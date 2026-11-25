@@ -14,7 +14,7 @@ answer repeated by a second model was adopted as often as a single model's wrong
 
 - Paper: [preprint link, once posted]
 - Preregistration: https://osf.io/nrmke (doi:10.17605/OSF.IO/NRMKE)
-- Archived release: [Zenodo DOI, once minted]
+- Archived release (Zenodo, all versions): https://doi.org/10.5281/zenodo.24534743
 
 ## What is included in the repository
 
