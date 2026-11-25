@@ -31,8 +31,8 @@ preregistration.
 
 ## Data access
 
-Under the consent participants gave (participant information sheet approved by the Queen Mary Ethics of Research
-Committee, DSREC107), individual-level data cannot be shared publicly but may be shared with qualified researchers.
+Under the consent participants gave (participant information sheet approved by the Queen Mary Business School
+Research Ethics Committee, DSREC107), individual-level data cannot be shared publicly but may be shared with qualified researchers.
 The anonymised trial-level data are therefore not posted here. Qualified researchers can request them from the
 author with a research plan and a data management plan; from October 2027 they will be held under controlled access
 at the UK Data Service. To reproduce the paper's numbers with them, place the files in `simulated/data_simulated/`

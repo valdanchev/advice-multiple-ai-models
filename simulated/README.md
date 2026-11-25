@@ -7,8 +7,8 @@ data from the study's participants. Aggregate study data are in `../aggregate_da
 Use it to check that the code runs and to see what each step produces. The numbers from the simulated data are
 **not** the paper's results and are **not** independent evidence for them (see *How the data are simulated*).
 
-Under the consent participants gave (participant information sheet approved by the Queen Mary Ethics of Research
-Committee, DSREC107), individual-level data cannot be shared publicly but may be shared with qualified researchers.
+Under the consent participants gave (participant information sheet approved by the Queen Mary Business School
+Research Ethics Committee, DSREC107), individual-level data cannot be shared publicly but may be shared with qualified researchers.
 See the top-level README for access.
 
 ## Contents
