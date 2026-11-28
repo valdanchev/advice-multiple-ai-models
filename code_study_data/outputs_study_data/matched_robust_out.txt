@@ -1,0 +1,4 @@
+main                         n= 6514  -0.484 (-0.538 to -0.430) P=7.5e-69 singular=FALSE
+excluding ambiguous keys     n= 5036  -0.545 (-0.613 to -0.477) P=9.2e-56 singular=FALSE
+excluding mathematics        n= 4562  -0.478 (-0.541 to -0.414) P=4.5e-49 singular=FALSE
+excluding fastest 5%         n= 6162  -0.481 (-0.534 to -0.428) P=4.1e-71 singular=FALSE

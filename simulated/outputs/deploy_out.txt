@@ -1,0 +1,40 @@
+
+== question bank (observed patterns) {'GPT-4o': np.float64(0.713), 'Claude 3.5 Sonnet': np.float64(0.74), 'Llama 3.1 70B': np.float64(0.509)}
+  random vendor              {'correct_per_100': np.float64(55.5), 'correct_ci': [52.9, 57.9], 'ai_errors_per_100': np.float64(3.55), 'ai_errors_ci': [3.05, 4.13]}
+  GPT-4o only                {'correct_per_100': np.float64(59.6), 'correct_ci': [56.1, 62.4], 'ai_errors_per_100': np.float64(3.01), 'ai_errors_ci': [2.51, 3.58]}
+  Claude 3.5 Sonnet only     {'correct_per_100': np.float64(61.5), 'correct_ci': [58.6, 64.1], 'ai_errors_per_100': np.float64(2.76), 'ai_errors_ci': [2.29, 3.24]}
+  Llama 3.1 70B only         {'correct_per_100': np.float64(45.3), 'correct_ci': [42.0, 48.6], 'ai_errors_per_100': np.float64(4.87), 'ai_errors_ci': [4.14, 5.67]}
+  show all three             {'correct_per_100': 63.0, 'correct_ci': [59.9, 65.9], 'ai_errors_per_100': 2.46, 'ai_errors_ci': [1.95, 2.97]}
+  majority only              {'correct_per_100': np.float64(61.0), 'correct_ci': [57.8, 63.7], 'ai_errors_per_100': np.float64(2.83), 'ai_errors_ci': [2.38, 3.35]}
+  Bayes-optimal              {'correct_per_100': 72.4, 'correct_ci': [68.2, 76.2], 'ai_errors_per_100': 5.19, 'ai_errors_ci': [4.18, 6.21]}
+  three minus Claude only    {'correct': np.float64(1.5), 'correct_ci': [-1.1, 4.6], 'ai_errors': np.float64(-0.3), 'ai_errors_ci': [-0.98, 0.32]}
+
+== rho = 0.366 (calibrated) {'GPT-4o': np.float64(0.713), 'Claude 3.5 Sonnet': np.float64(0.741), 'Llama 3.1 70B': np.float64(0.509)}
+  random vendor              {'correct_per_100': np.float64(55.4), 'correct_ci': [54.3, 56.7], 'ai_errors_per_100': np.float64(3.55), 'ai_errors_ci': [3.14, 4.01]}
+  GPT-4o only                {'correct_per_100': np.float64(59.6), 'correct_ci': [58.3, 60.9], 'ai_errors_per_100': np.float64(3.01), 'ai_errors_ci': [2.66, 3.43]}
+  Claude 3.5 Sonnet only     {'correct_per_100': np.float64(61.5), 'correct_ci': [60.1, 62.9], 'ai_errors_per_100': np.float64(2.76), 'ai_errors_ci': [2.44, 3.14]}
+  Llama 3.1 70B only         {'correct_per_100': np.float64(45.2), 'correct_ci': [44.3, 46.2], 'ai_errors_per_100': np.float64(4.88), 'ai_errors_ci': [4.27, 5.51]}
+  show all three             {'correct_per_100': np.float64(62.8), 'correct_ci': [61.6, 64.2], 'ai_errors_per_100': np.float64(2.07), 'ai_errors_ci': [1.77, 2.35]}
+  majority only              {'correct_per_100': np.float64(62.7), 'correct_ci': [61.3, 64.0], 'ai_errors_per_100': np.float64(2.61), 'ai_errors_ci': [2.3, 2.97]}
+  Bayes-optimal              {'correct_per_100': np.float64(74.5), 'correct_ci': [74.3, 74.8], 'ai_errors_per_100': np.float64(3.91), 'ai_errors_ci': [3.57, 4.29]}
+  three minus Claude only    {'correct': np.float64(1.3), 'correct_ci': [-0.7, 3.3], 'ai_errors': np.float64(-0.69), 'ai_errors_ci': [-1.17, -0.19]}
+
+== rho = 0 {'GPT-4o': np.float64(0.713), 'Claude 3.5 Sonnet': np.float64(0.741), 'Llama 3.1 70B': np.float64(0.509)}
+  random vendor              {'correct_per_100': np.float64(55.5), 'correct_ci': [54.3, 56.7], 'ai_errors_per_100': np.float64(3.55), 'ai_errors_ci': [3.14, 4.01]}
+  GPT-4o only                {'correct_per_100': np.float64(59.6), 'correct_ci': [58.3, 60.9], 'ai_errors_per_100': np.float64(3.01), 'ai_errors_ci': [2.66, 3.43]}
+  Claude 3.5 Sonnet only     {'correct_per_100': np.float64(61.5), 'correct_ci': [60.1, 62.9], 'ai_errors_per_100': np.float64(2.76), 'ai_errors_ci': [2.44, 3.14]}
+  Llama 3.1 70B only         {'correct_per_100': np.float64(45.3), 'correct_ci': [44.3, 46.3], 'ai_errors_per_100': np.float64(4.88), 'ai_errors_ci': [4.27, 5.51]}
+  show all three             {'correct_per_100': np.float64(64.5), 'correct_ci': [63.1, 66.0], 'ai_errors_per_100': np.float64(1.21), 'ai_errors_ci': [0.99, 1.43]}
+  majority only              {'correct_per_100': np.float64(65.6), 'correct_ci': [64.1, 67.0], 'ai_errors_per_100': np.float64(2.23), 'ai_errors_ci': [1.96, 2.55]}
+  Bayes-optimal              {'correct_per_100': np.float64(78.3), 'correct_ci': [77.9, 78.6], 'ai_errors_per_100': np.float64(2.53), 'ai_errors_ci': [2.26, 2.78]}
+  three minus Claude only    {'correct': np.float64(3.0), 'correct_ci': [0.9, 5.1], 'ai_errors': np.float64(-1.55), 'ai_errors_ci': [-2.0, -1.12]}
+
+== rho = 0.5 {'GPT-4o': np.float64(0.713), 'Claude 3.5 Sonnet': np.float64(0.74), 'Llama 3.1 70B': np.float64(0.509)}
+  random vendor              {'correct_per_100': np.float64(55.5), 'correct_ci': [54.3, 56.7], 'ai_errors_per_100': np.float64(3.55), 'ai_errors_ci': [3.14, 4.01]}
+  GPT-4o only                {'correct_per_100': np.float64(59.6), 'correct_ci': [58.3, 60.9], 'ai_errors_per_100': np.float64(3.01), 'ai_errors_ci': [2.66, 3.43]}
+  Claude 3.5 Sonnet only     {'correct_per_100': np.float64(61.5), 'correct_ci': [60.1, 62.8], 'ai_errors_per_100': np.float64(2.76), 'ai_errors_ci': [2.44, 3.15]}
+  Llama 3.1 70B only         {'correct_per_100': np.float64(45.3), 'correct_ci': [44.3, 46.3], 'ai_errors_per_100': np.float64(4.87), 'ai_errors_ci': [4.27, 5.51]}
+  show all three             {'correct_per_100': np.float64(61.8), 'correct_ci': [60.7, 63.2], 'ai_errors_per_100': np.float64(2.63), 'ai_errors_ci': [2.25, 3.0]}
+  majority only              {'correct_per_100': np.float64(60.8), 'correct_ci': [59.5, 62.1], 'ai_errors_per_100': np.float64(2.85), 'ai_errors_ci': [2.52, 3.25]}
+  Bayes-optimal              {'correct_per_100': np.float64(72.1), 'correct_ci': [71.9, 72.3], 'ai_errors_per_100': np.float64(4.79), 'ai_errors_ci': [4.35, 5.27]}
+  three minus Claude only    {'correct': np.float64(0.3), 'correct_ci': [-1.6, 2.4], 'ai_errors': np.float64(-0.13), 'ai_errors_ci': [-0.67, 0.41]}

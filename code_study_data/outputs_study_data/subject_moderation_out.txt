@@ -1,0 +1,25 @@
+Data: d
+Models:
+m0: final_correct ~ nl * ex + init_correct + subject + (1 | pid) + (1 + n_llm_c | item)
+m1: final_correct ~ nl * ex + init_correct + subject * nl + (1 | pid) + (1 + n_llm_c | item)
+   npar    AIC    BIC  logLik deviance  Chisq Df Pr(>Chisq)
+m0   12 8321.4 8412.1 -4148.7   8297.4                     
+m1   15 8326.1 8439.4 -4148.1   8296.1 1.3432  3     0.7189
+subject = business:
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   0.0584 0.0992 Inf -0.135958     0.253   0.589  0.5560
+
+subject = college_mathematics:
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   0.2068 0.1049 Inf  0.001298     0.412   1.972  0.0486
+
+subject = global_facts:
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   0.1939 0.0991 Inf -0.000201     0.388   1.958  0.0502
+
+subject = health_nutrition:
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   0.1331 0.0966 Inf -0.056317     0.322   1.377  0.1685
+
+Results are averaged over the levels of: ex, init_correct 
+Confidence level used: 0.95 

@@ -18,16 +18,24 @@ t1 = g.agg(n_trials=("final_correct", "size"), n_initial_correct=("init_correct"
            n_beneficial_switch=("benefit", lambda s: int(s.fillna(0).sum()))).reset_index()
 t1.to_csv(f"{OUT}/agg_condition_question.csv", index=False)
 
-# 2. Adoption of a model's wrong answer (matched rows), by condition, question, model and what the other two models said
+# 2. Adoption of a model's wrong answer, one row per model whose wrong answer was shown (used for the analyses by model),
+#    by condition, question, model and what the other two models said
 t2 = (dm.groupby(["cond", "item", "model_m", "others"]).agg(n_rows=("adopt_m", "size"), n_adopted=("adopt_m", "sum"))
       .reset_index().rename(columns={"model_m": "model", "others": "other_models"}))
-t2.to_csv(f"{OUT}/agg_wrong_answer_adoption.csv", index=False)
+t2.to_csv(f"{OUT}/agg_wrong_answer_adoption_by_model.csv", index=False)
 
-# 3. Table 1 of the paper: adoption by what the other two models said (pooled)
-t3 = dm.groupby(["n_llm", "others"]).agg(n_rows=("adopt_m", "size"), n_adopted=("adopt_m", "sum")).reset_index()
-t3["adoption_rate"] = (t3.n_adopted / t3.n_rows).round(3); t3.to_csv(f"{OUT}/agg_table1_adoption_by_pattern.csv", index=False)
+# 3. Adoption of a wrong answer, one outcome per decision and distinct wrong answer (as in M3, M4 and Table 1),
+#    by condition, question, wrong answer and what the other two models said
+u = dm.drop_duplicates(["pid", "item", "ans_m"])
+t2b = (u.groupby(["cond", "item", "ans_m", "others"]).agg(n_decisions=("adopt_m", "size"), n_adopted=("adopt_m", "sum"))
+       .reset_index().rename(columns={"ans_m": "wrong_answer", "others": "other_models"}))
+t2b.to_csv(f"{OUT}/agg_wrong_answer_adoption.csv", index=False)
 
-# 4. Condition-level summaries of participant-level measures (means, SDs, quartiles; no individual values)
+# 4. Table 1 of the paper: adoption by what the other two models said (pooled), one outcome per decision
+t3 = u.groupby(["n_llm", "others"]).agg(n_decisions=("adopt_m", "size"), n_adopted=("adopt_m", "sum")).reset_index()
+t3["adoption_rate"] = (t3.n_adopted / t3.n_decisions).round(3); t3.to_csv(f"{OUT}/agg_table1_adoption_by_pattern.csv", index=False)
+
+# 5. Condition-level summaries of participant-level measures (means, SDs, quartiles; no individual values)
 part = d.groupby(["cond", "pid"]).agg(initial_accuracy=("init_correct", "mean"), final_accuracy=("final_correct", "mean"),
                                        switch_rate=("switched", "mean")).reset_index()
 part["net_gain"] = part.final_accuracy - part.initial_accuracy
@@ -39,7 +47,7 @@ for c, gr in part.groupby("cond"):
                                 "q25": round(x.quantile(.25), 4), "median": round(x.median(), 4), "q75": round(x.quantile(.75), 4)})
 pd.DataFrame(rows).to_csv(f"{OUT}/agg_condition_summaries.csv", index=False)
 
-# 5. Demographics and ratings by condition (counts). Cells below 5 are suppressed. Because each condition's total is
+# 6. Demographics and ratings by condition (counts). Cells below 5 are suppressed. Because each condition's total is
 # known, a lone suppressed cell could be recovered by subtraction, so within each variable and condition the smallest
 # remaining cell is also suppressed whenever exactly one cell would otherwise be suppressed (secondary suppression).
 rows = []

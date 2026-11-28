@@ -1,0 +1,463 @@
+{
+ "rho_calibrated": 0.366,
+ "inputs": {
+  "question bank (observed patterns)": {
+   "freq": {
+    "3C": 0.416,
+    "2C1W": 0.286,
+    "1C2W-agree": 0.051,
+    "1C2W-split": 0.093,
+    "0C3W-agree": 0.053,
+    "0C3W-2+1": 0.059,
+    "0C3W-split": 0.043
+   },
+   "model_acc": {
+    "GPT-4o": 0.713,
+    "Claude 3.5 Sonnet": 0.74,
+    "Llama 3.1 70B": 0.509
+   }
+  },
+  "rho = 0.366 (calibrated)": {
+   "freq": {
+    "3C": 0.325,
+    "2C1W": 0.385,
+    "1C2W-agree": 0.075,
+    "1C2W-split": 0.143,
+    "0C3W-agree": 0.021,
+    "0C3W-2+1": 0.035,
+    "0C3W-split": 0.017
+   },
+   "model_acc": {
+    "GPT-4o": 0.713,
+    "Claude 3.5 Sonnet": 0.741,
+    "Llama 3.1 70B": 0.509
+   }
+  },
+  "rho = 0": {
+   "freq": {
+    "3C": 0.27,
+    "2C1W": 0.46,
+    "1C2W-agree": 0.025,
+    "1C2W-split": 0.207,
+    "0C3W-agree": 0.0,
+    "0C3W-2+1": 0.011,
+    "0C3W-split": 0.026
+   },
+   "model_acc": {
+    "GPT-4o": 0.713,
+    "Claude 3.5 Sonnet": 0.741,
+    "Llama 3.1 70B": 0.509
+   }
+  },
+  "rho = 0.5": {
+   "freq": {
+    "3C": 0.371,
+    "2C1W": 0.325,
+    "1C2W-agree": 0.097,
+    "1C2W-split": 0.102,
+    "0C3W-agree": 0.049,
+    "0C3W-2+1": 0.045,
+    "0C3W-split": 0.011
+   },
+   "model_acc": {
+    "GPT-4o": 0.713,
+    "Claude 3.5 Sonnet": 0.74,
+    "Llama 3.1 70B": 0.509
+   }
+  }
+ },
+ "results": {
+  "question bank (observed patterns)": {
+   "random vendor": {
+    "correct_per_100": 58.0,
+    "correct_ci": [
+     55.3,
+     60.9
+    ],
+    "ai_errors_per_100": 2.53,
+    "ai_errors_ci": [
+     2.17,
+     2.96
+    ]
+   },
+   "GPT-4o only": {
+    "correct_per_100": 62.7,
+    "correct_ci": [
+     59.1,
+     66.1
+    ],
+    "ai_errors_per_100": 2.11,
+    "ai_errors_ci": [
+     1.72,
+     2.52
+    ]
+   },
+   "Claude 3.5 Sonnet only": {
+    "correct_per_100": 64.9,
+    "correct_ci": [
+     61.8,
+     68.1
+    ],
+    "ai_errors_per_100": 1.91,
+    "ai_errors_ci": [
+     1.57,
+     2.33
+    ]
+   },
+   "Llama 3.1 70B only": {
+    "correct_per_100": 46.5,
+    "correct_ci": [
+     42.6,
+     50.0
+    ],
+    "ai_errors_per_100": 3.58,
+    "ai_errors_ci": [
+     3.07,
+     4.17
+    ]
+   },
+   "show all three": {
+    "correct_per_100": 63.7,
+    "correct_ci": [
+     60.2,
+     66.8
+    ],
+    "ai_errors_per_100": 1.34,
+    "ai_errors_ci": [
+     1.06,
+     1.7
+    ]
+   },
+   "majority only": {
+    "correct_per_100": 64.2,
+    "correct_ci": [
+     61.0,
+     67.7
+    ],
+    "ai_errors_per_100": 1.97,
+    "ai_errors_ci": [
+     1.64,
+     2.37
+    ]
+   },
+   "Bayes-optimal": {
+    "correct_per_100": 72.2,
+    "correct_ci": [
+     68.0,
+     75.8
+    ],
+    "ai_errors_per_100": 1.96,
+    "ai_errors_ci": [
+     1.56,
+     2.44
+    ]
+   },
+   "three minus Claude only": {
+    "correct": -1.1,
+    "correct_ci": [
+     -4.0,
+     1.6
+    ],
+    "ai_errors": -0.57,
+    "ai_errors_ci": [
+     -0.98,
+     -0.16
+    ]
+   }
+  },
+  "rho = 0.366 (calibrated)": {
+   "random vendor": {
+    "correct_per_100": 58.0,
+    "correct_ci": [
+     56.7,
+     59.2
+    ],
+    "ai_errors_per_100": 2.54,
+    "ai_errors_ci": [
+     2.21,
+     2.85
+    ]
+   },
+   "GPT-4o only": {
+    "correct_per_100": 62.7,
+    "correct_ci": [
+     61.3,
+     64.0
+    ],
+    "ai_errors_per_100": 2.11,
+    "ai_errors_ci": [
+     1.84,
+     2.37
+    ]
+   },
+   "Claude 3.5 Sonnet only": {
+    "correct_per_100": 64.9,
+    "correct_ci": [
+     63.4,
+     66.2
+    ],
+    "ai_errors_per_100": 1.91,
+    "ai_errors_ci": [
+     1.67,
+     2.15
+    ]
+   },
+   "Llama 3.1 70B only": {
+    "correct_per_100": 46.4,
+    "correct_ci": [
+     45.3,
+     47.4
+    ],
+    "ai_errors_per_100": 3.59,
+    "ai_errors_ci": [
+     3.12,
+     4.05
+    ]
+   },
+   "show all three": {
+    "correct_per_100": 65.0,
+    "correct_ci": [
+     63.9,
+     66.1
+    ],
+    "ai_errors_per_100": 1.1,
+    "ai_errors_ci": [
+     0.92,
+     1.34
+    ]
+   },
+   "majority only": {
+    "correct_per_100": 66.2,
+    "correct_ci": [
+     64.7,
+     67.6
+    ],
+    "ai_errors_per_100": 1.79,
+    "ai_errors_ci": [
+     1.56,
+     2.01
+    ]
+   },
+   "Bayes-optimal": {
+    "correct_per_100": 74.2,
+    "correct_ci": [
+     73.9,
+     74.5
+    ],
+    "ai_errors_per_100": 1.62,
+    "ai_errors_ci": [
+     1.38,
+     1.92
+    ]
+   },
+   "three minus Claude only": {
+    "correct": 0.1,
+    "correct_ci": [
+     -1.6,
+     2.0
+    ],
+    "ai_errors": -0.8,
+    "ai_errors_ci": [
+     -1.1,
+     -0.49
+    ]
+   }
+  },
+  "rho = 0": {
+   "random vendor": {
+    "correct_per_100": 58.0,
+    "correct_ci": [
+     56.7,
+     59.2
+    ],
+    "ai_errors_per_100": 2.54,
+    "ai_errors_ci": [
+     2.21,
+     2.85
+    ]
+   },
+   "GPT-4o only": {
+    "correct_per_100": 62.7,
+    "correct_ci": [
+     61.3,
+     64.0
+    ],
+    "ai_errors_per_100": 2.11,
+    "ai_errors_ci": [
+     1.84,
+     2.37
+    ]
+   },
+   "Claude 3.5 Sonnet only": {
+    "correct_per_100": 64.9,
+    "correct_ci": [
+     63.4,
+     66.2
+    ],
+    "ai_errors_per_100": 1.91,
+    "ai_errors_ci": [
+     1.67,
+     2.15
+    ]
+   },
+   "Llama 3.1 70B only": {
+    "correct_per_100": 46.4,
+    "correct_ci": [
+     45.3,
+     47.4
+    ],
+    "ai_errors_per_100": 3.59,
+    "ai_errors_ci": [
+     3.12,
+     4.04
+    ]
+   },
+   "show all three": {
+    "correct_per_100": 67.6,
+    "correct_ci": [
+     66.4,
+     68.8
+    ],
+    "ai_errors_per_100": 0.84,
+    "ai_errors_ci": [
+     0.65,
+     1.07
+    ]
+   },
+   "majority only": {
+    "correct_per_100": 69.5,
+    "correct_ci": [
+     67.9,
+     70.9
+    ],
+    "ai_errors_per_100": 1.49,
+    "ai_errors_ci": [
+     1.3,
+     1.68
+    ]
+   },
+   "Bayes-optimal": {
+    "correct_per_100": 78.0,
+    "correct_ci": [
+     77.6,
+     78.4
+    ],
+    "ai_errors_per_100": 1.24,
+    "ai_errors_ci": [
+     1.03,
+     1.47
+    ]
+   },
+   "three minus Claude only": {
+    "correct": 2.7,
+    "correct_ci": [
+     1.0,
+     4.6
+    ],
+    "ai_errors": -1.07,
+    "ai_errors_ci": [
+     -1.38,
+     -0.76
+    ]
+   }
+  },
+  "rho = 0.5": {
+   "random vendor": {
+    "correct_per_100": 58.0,
+    "correct_ci": [
+     56.7,
+     59.2
+    ],
+    "ai_errors_per_100": 2.54,
+    "ai_errors_ci": [
+     2.21,
+     2.85
+    ]
+   },
+   "GPT-4o only": {
+    "correct_per_100": 62.7,
+    "correct_ci": [
+     61.3,
+     64.0
+    ],
+    "ai_errors_per_100": 2.11,
+    "ai_errors_ci": [
+     1.84,
+     2.37
+    ]
+   },
+   "Claude 3.5 Sonnet only": {
+    "correct_per_100": 64.8,
+    "correct_ci": [
+     63.4,
+     66.2
+    ],
+    "ai_errors_per_100": 1.91,
+    "ai_errors_ci": [
+     1.67,
+     2.15
+    ]
+   },
+   "Llama 3.1 70B only": {
+    "correct_per_100": 46.5,
+    "correct_ci": [
+     45.4,
+     47.4
+    ],
+    "ai_errors_per_100": 3.59,
+    "ai_errors_ci": [
+     3.12,
+     4.04
+    ]
+   },
+   "show all three": {
+    "correct_per_100": 63.4,
+    "correct_ci": [
+     62.3,
+     64.5
+    ],
+    "ai_errors_per_100": 1.3,
+    "ai_errors_ci": [
+     1.08,
+     1.55
+    ]
+   },
+   "majority only": {
+    "correct_per_100": 64.1,
+    "correct_ci": [
+     62.6,
+     65.4
+    ],
+    "ai_errors_per_100": 1.98,
+    "ai_errors_ci": [
+     1.73,
+     2.23
+    ]
+   },
+   "Bayes-optimal": {
+    "correct_per_100": 71.8,
+    "correct_ci": [
+     71.6,
+     72.0
+    ],
+    "ai_errors_per_100": 1.88,
+    "ai_errors_ci": [
+     1.6,
+     2.23
+    ]
+   },
+   "three minus Claude only": {
+    "correct": -1.5,
+    "correct_ci": [
+     -3.2,
+     0.4
+    ],
+    "ai_errors": -0.61,
+    "ai_errors_ci": [
+     -0.93,
+     -0.28
+    ]
+   }
+  }
+ }
+}

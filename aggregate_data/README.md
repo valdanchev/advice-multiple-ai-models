@@ -9,3 +9,8 @@ and Table 1 (`agg_table1_adoption_by_pattern.csv`).
 Column `config` gives the advice pattern for the question (for example, 2C1W = two models correct, one wrong).
 Column `other_models` gives, for a model's wrong answer, what the other two models said; "alone" means the
 one-model conditions.
+
+`agg_wrong_answer_adoption.csv` and `agg_table1_adoption_by_pattern.csv` count one outcome per decision and distinct
+wrong answer, as in the paper's M3, M4 and Table 1: a wrong answer given by two models counts once.
+`agg_wrong_answer_adoption_by_model.csv` counts one row per model whose wrong answer was shown, as in the analyses by
+model.

@@ -1,0 +1,16 @@
+C1_vs_T1_randomised_study1
+   overreliance {'a': 0.596, 'b': 0.241, 'diff': -0.355, 'ci': [-0.386, -0.325], 'mw_p': 0.0}
+   final_accuracy {'a': 0.417, 'b': 0.49, 'diff': 0.074, 'ci': [0.052, 0.095], 'mw_p': 0.0}
+   net_gain {'a': 0.23, 'b': 0.291, 'diff': 0.061, 'ci': [0.039, 0.083], 'mw_p': 0.0}
+T1_vs_T2_randomised_reasoning
+   overreliance {'a': 0.241, 'b': 0.239, 'diff': -0.001, 'ci': [-0.02, 0.017], 'mw_p': 0.915}
+   final_accuracy {'a': 0.49, 'b': 0.484, 'diff': -0.007, 'ci': [-0.029, 0.015], 'mw_p': 0.638}
+   net_gain {'a': 0.291, 'b': 0.31, 'diff': 0.018, 'ci': [-0.005, 0.041], 'mw_p': 0.166}
+C2_vs_T2_added
+   overreliance {'a': 0.674, 'b': 0.239, 'diff': -0.435, 'ci': [-0.463, -0.406], 'mw_p': 0.0}
+   final_accuracy {'a': 0.432, 'b': 0.484, 'diff': 0.051, 'ci': [0.031, 0.072], 'mw_p': 0.0}
+   net_gain {'a': 0.24, 'b': 0.31, 'diff': 0.07, 'ci': [0.046, 0.093], 'mw_p': 0.0}
+C1_vs_C2_not_randomised
+   overreliance {'a': 0.596, 'b': 0.674, 'diff': 0.078, 'ci': [0.04, 0.116], 'mw_p': 0.0}
+   final_accuracy {'a': 0.417, 'b': 0.432, 'diff': 0.015, 'ci': [-0.004, 0.035], 'mw_p': 0.131}
+   net_gain {'a': 0.23, 'b': 0.24, 'diff': 0.01, 'ci': [-0.013, 0.032], 'mw_p': 0.285}

@@ -1,0 +1,24 @@
+{
+ "target_match_rate": 0.35271253961945825,
+ "rho_calibrated": 0.366,
+ "rho=0.000": {
+  "implied_match_rate": 0.0,
+  "pair_both_wrong": 0.09,
+  "all_three_wrong": 0.025
+ },
+ "rho=0.353": {
+  "implied_match_rate": 0.334,
+  "pair_both_wrong": 0.117,
+  "all_three_wrong": 0.054
+ },
+ "rho=0.366": {
+  "implied_match_rate": 0.353,
+  "pair_both_wrong": 0.119,
+  "all_three_wrong": 0.056
+ },
+ "rho=0.500": {
+  "implied_match_rate": 0.546,
+  "pair_both_wrong": 0.144,
+  "all_three_wrong": 0.086
+ }
+}

@@ -1,1 +1,9 @@
-ok
+                            adopt_m    opt
+others                                    
+alone                         0.695  1.000
+both correct                  0.037  0.000
+one correct, one different    0.115  0.345
+one correct, one agrees       0.688  1.000
+both wrong, none agree        0.066  0.142
+both wrong, one agrees        0.692  1.000
+{'alone': [np.float64(0.695), np.float64(0.675), np.float64(0.715)], 'both correct': [np.float64(0.037), np.float64(0.03), np.float64(0.044)], 'both wrong, none agree': [np.float64(0.066), np.float64(0.054), np.float64(0.078)], 'both wrong, one agrees': [np.float64(0.692), np.float64(0.656), np.float64(0.726)], 'one correct, one agrees': [np.float64(0.688), np.float64(0.658), np.float64(0.719)], 'one correct, one different': [np.float64(0.115), np.float64(0.103), np.float64(0.125)]}

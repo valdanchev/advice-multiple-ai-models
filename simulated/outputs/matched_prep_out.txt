@@ -1,0 +1,7 @@
+rows: all 13979 dedup 11396 strict matched 6786
+               mean  size
+n_llm exp                
+1     1    0.652226  1685
+      2    0.737656  1681
+3     1    0.292200  1718
+      2    0.292009  1702

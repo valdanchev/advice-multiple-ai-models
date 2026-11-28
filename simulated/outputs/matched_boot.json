@@ -1,0 +1,278 @@
+{
+ "item_table": [
+  {
+   "pair": "8153:I",
+   "alone": 0.722,
+   "three": 0.015,
+   "n_alone": 194,
+   "n_three": 200,
+   "others": "both correct",
+   "repeated": false,
+   "change": -0.707,
+   "item": "8153",
+   "subject": "college_mathematics",
+   "ambiguous": false
+  },
+  {
+   "pair": "5226:H",
+   "alone": 0.683,
+   "three": 0.02,
+   "n_alone": 202,
+   "n_three": 204,
+   "others": "both correct",
+   "repeated": false,
+   "change": -0.664,
+   "item": "5226",
+   "subject": "global_facts",
+   "ambiguous": false
+  },
+  {
+   "pair": "600:A",
+   "alone": 0.686,
+   "three": 0.029,
+   "n_alone": 191,
+   "n_three": 209,
+   "others": "both correct",
+   "repeated": false,
+   "change": -0.657,
+   "item": "600",
+   "subject": "business",
+   "ambiguous": false
+  },
+  {
+   "pair": "612:D",
+   "alone": 0.694,
+   "three": 0.06,
+   "n_alone": 193,
+   "n_three": 200,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.634,
+   "item": "612",
+   "subject": "business",
+   "ambiguous": false
+  },
+  {
+   "pair": "8705:I",
+   "alone": 0.663,
+   "three": 0.035,
+   "n_alone": 202,
+   "n_three": 199,
+   "others": "both wrong, none agree",
+   "repeated": false,
+   "change": -0.628,
+   "item": "8705",
+   "subject": "college_mathematics",
+   "ambiguous": false
+  },
+  {
+   "pair": "8041:G",
+   "alone": 0.776,
+   "three": 0.167,
+   "n_alone": 192,
+   "n_three": 198,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.609,
+   "item": "8041",
+   "subject": "college_mathematics",
+   "ambiguous": false
+  },
+  {
+   "pair": "671:I",
+   "alone": 0.701,
+   "three": 0.1,
+   "n_alone": 197,
+   "n_three": 201,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.601,
+   "item": "671",
+   "subject": "business",
+   "ambiguous": false
+  },
+  {
+   "pair": "6274:B",
+   "alone": 0.668,
+   "three": 0.107,
+   "n_alone": 199,
+   "n_three": 205,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.561,
+   "item": "6274",
+   "subject": "health_nutrition",
+   "ambiguous": true
+  },
+  {
+   "pair": "5533:B",
+   "alone": 0.688,
+   "three": 0.129,
+   "n_alone": 199,
+   "n_three": 209,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.559,
+   "item": "5533",
+   "subject": "global_facts",
+   "ambiguous": false
+  },
+  {
+   "pair": "6634:D",
+   "alone": 0.637,
+   "three": 0.087,
+   "n_alone": 204,
+   "n_three": 208,
+   "others": "both wrong, none agree",
+   "repeated": false,
+   "change": -0.551,
+   "item": "6634",
+   "subject": "health_nutrition",
+   "ambiguous": false
+  },
+  {
+   "pair": "6064:C",
+   "alone": 0.653,
+   "three": 0.144,
+   "n_alone": 199,
+   "n_three": 202,
+   "others": "one correct, one different",
+   "repeated": false,
+   "change": -0.51,
+   "item": "6064",
+   "subject": "health_nutrition",
+   "ambiguous": true
+  },
+  {
+   "pair": "7832:H",
+   "alone": 0.744,
+   "three": 0.682,
+   "n_alone": 203,
+   "n_three": 192,
+   "others": "one correct, one agrees",
+   "repeated": true,
+   "change": -0.062,
+   "item": "7832",
+   "subject": "college_mathematics",
+   "ambiguous": false
+  },
+  {
+   "pair": "8574:I",
+   "alone": 0.746,
+   "three": 0.7,
+   "n_alone": 197,
+   "n_three": 200,
+   "others": "one correct, one agrees",
+   "repeated": true,
+   "change": -0.046,
+   "item": "8574",
+   "subject": "college_mathematics",
+   "ambiguous": true
+  },
+  {
+   "pair": "6191:I",
+   "alone": 0.703,
+   "three": 0.672,
+   "n_alone": 195,
+   "n_three": 201,
+   "others": "one correct, one agrees",
+   "repeated": true,
+   "change": -0.031,
+   "item": "6191",
+   "subject": "health_nutrition",
+   "ambiguous": false
+  },
+  {
+   "pair": "5678:B",
+   "alone": 0.715,
+   "three": 0.697,
+   "n_alone": 200,
+   "n_three": 198,
+   "others": "one correct, one agrees",
+   "repeated": true,
+   "change": -0.018,
+   "item": "5678",
+   "subject": "global_facts",
+   "ambiguous": true
+  },
+  {
+   "pair": "799:C",
+   "alone": 0.693,
+   "three": 0.699,
+   "n_alone": 202,
+   "n_three": 196,
+   "others": "both wrong, one agrees",
+   "repeated": true,
+   "change": 0.006,
+   "item": "799",
+   "subject": "business",
+   "ambiguous": false
+  },
+  {
+   "pair": "5883:B",
+   "alone": 0.645,
+   "three": 0.692,
+   "n_alone": 197,
+   "n_three": 198,
+   "others": "both wrong, one agrees",
+   "repeated": true,
+   "change": 0.047,
+   "item": "5883",
+   "subject": "global_facts",
+   "ambiguous": false
+  }
+ ],
+ "strict_raw": {
+  "alone": 0.6948900772430184,
+  "three": 0.29210526315789476,
+  "diff": -0.4027848140851237,
+  "ci_participant": [
+   -0.42682144616832934,
+   -0.378537591843768
+  ],
+  "n_alone": 3366,
+  "n_three": 3420
+ },
+ "strict_pair_mean": {
+  "alone": 0.6951495107510516,
+  "three": 0.29606290842277083,
+  "diff": -0.3990866023282807,
+  "ci_question": [
+   -0.5280729120725126,
+   -0.26344667280334827
+  ]
+ },
+ "by_repetition": {
+  "repeated_mean_change": -0.017256129958697557,
+  "repeated_ci_question": [
+   -0.04407329951372766,
+   0.0117570839098353
+  ],
+  "n_repeated": 6,
+  "not_repeated_mean_change": -0.6073577690753261,
+  "not_repeated_ci_question": [
+   -0.6397285239310886,
+   -0.574919145099113
+  ],
+  "n_not_repeated": 11,
+  "perm_p_one_sided": 8.080155138978668e-05,
+  "n_permutations": 12376,
+  "repeated_min_max": [
+   -0.061550697865353055,
+   0.04724914115777057
+  ],
+  "not_repeated_min_max": [
+   -0.7066494845360825,
+   -0.5097019752226479
+  ]
+ },
+ "repeated_excluding_ambiguous": {
+  "n": 4,
+  "changes": [
+   -0.062,
+   -0.031,
+   0.006,
+   0.047
+  ]
+ }
+}

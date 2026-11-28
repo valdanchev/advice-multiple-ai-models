@@ -22,8 +22,8 @@ See the top-level README for access.
 | `materials/advice_final.json` | The answers each model gave, as shown to participants |
 | `materials/mmlu_pro_model_outputs_4subjects.csv` | Public MMLU-Pro outputs of GPT-4o, Claude 3.5 Sonnet and Llama 3.1 70B on the 1,126 questions in the four subjects (TIGER-Lab release). Used for model accuracies, error correlation and ρ, so these parts reproduce the paper's values exactly. |
 | `analysis/` | The analysis scripts |
-| `intermediate/` | Derived files written by the scripts (`d.csv`, `dm.csv`, `.rds`) |
-| `outputs/` | Console outputs, `params.json`, `bench_policy.json` and Figs 1–5 (`outputs/figs/`) |
+| `intermediate/` | Derived files written by the scripts (`d.csv`, `dm.csv`, `dm_dedup.csv`, `benchmark.csv`, `.rds`) |
+| `outputs/` | Console outputs, JSON results (`params.json`, `bench_policy.json`, `deploy.json` and others) and Figs 1–5 (`outputs/figs/`) |
 | `run_all.sh` | Runs everything in order |
 
 ## How the data are simulated
@@ -56,21 +56,33 @@ Run `bash run_all.sh` from this folder; it runs every step below in order.
 | Step | Script | Does | Writes to `outputs/` |
 |---|---|---|---|
 | 1 | `simulate/simulate_data.py` | Simulated trials and participants | `simulate_log.txt` |
-| 2 | `analysis/derive.py` | Derived variables; ρ and model accuracies from the public MMLU-Pro outputs; Bayesian benchmark | `derive_log.txt`, `params.json` |
-| 3 | `analysis/models.R` | Logistic mixed models: final accuracy, harmful and beneficial switches, matched adoption, adoption by what the other models said, reasoning, model identity | `models_out.txt` |
+| 2 | `analysis/derive.py` | Derived variables; model accuracies, pattern frequencies and the share of matching wrong answers from the public MMLU-Pro outputs; Bayesian benchmark at ρ = 0.35 | `derive_log.txt`, `params.json` |
+| 3 | `analysis/models.R` | Logistic mixed models: final accuracy, harmful and beneficial switches, reasoning, model identity, and adoption with one outcome per model (the paper's M3 and M4 are step 15) | `models_out.txt` |
 | 4 | `analysis/robust.R` | Robustness checks, time per decision, moderators | `robust_out.txt` |
 | 5 | `analysis/m9.R` | Moderator models | `m9_out.txt` |
 | 6 | `analysis/baserates.R` | Results reweighted to the models' natural agreement patterns | `baserates_out.txt` |
 | 7 | `analysis/additional_analyses.R` | Net gain in accuracy, decision-level overreliance, demographic moderators, stimulus correlations, private knowledge and confidence | `additional_analyses_out.txt` |
-| 8 | `analysis/benchmark_confidence.py` | Benchmark with confidence-specific priors | `benchmark_confidence_out.txt` |
-| 9 | `analysis/error_correlation.py` | Error correlation on the full question bank: co-failure by model pair, shared wrong answers and ρ | `error_correlation_out.txt` |
-| 10 | `analysis/bench_policy.py` | Benchmark summaries and the deployment simulation (ρ = 0.35, 0, 0.5) | `bench_policy.json` |
-| 11 | `analysis/figures.py`, `analysis/fig1.py` | Figs 1–5 | `figs/*.png` |
+| 8 | `analysis/benchmark_confidence.py` | Benchmark with confidence-specific priors, at the calibrated ρ (runs after step 21) | `benchmark_confidence_out.txt` |
+| 9 | `analysis/error_correlation.py` | Error correlation on the full question bank: co-failure by model pair, shared wrong answers and the share of matching wrong answers | `error_correlation_out.txt` |
+| 10 | `analysis/bench_policy.py` | Pattern frequencies in the question bank and benchmark summaries at ρ = 0.35 (used by steps 24 and 25) | `bench_policy.json` |
+| 11 | `analysis/fig1.py` | Fig 1 | `figs/fig1_design.png` |
 | 12 | `analysis/prereg_tests.py` | Preregistered tests: H1 (C1 vs T1) and H2 (T1 vs T2) on overreliance and final accuracy. Also the added Study 2 comparison (C2 vs T2), net gain, an equal-weight sensitivity check, condition balance and a participant-cluster bootstrap of matched adoption | `prereg_tests_out.txt` |
 | 13 | `analysis/e2_trial_cluster.R` | Matched adoption model with a random intercept for each decision | `e2_trial_cluster_out.txt` |
 | 14 | `analysis/fit_diagnostics.R` | Singularity and convergence of every mixed model | `fit_diagnostics_out.txt` |
-| 15 | `analysis/si_tables.R` | Full fixed- and random-effects tables (SI Appendix, S5) | `si_tables_out.txt`, `si_tables.json` |
-| 16 | `analysis/si_logodds.R` | Condition effects as odds ratios (SI Appendix, S5) | `si_logodds_out.txt` |
+| 15 | `analysis/matched_prep.py`, `analysis/matched_models.R` | One outcome per decision and distinct wrong answer; M3 (the 17 wrong answers shown alone, and all wrong answers) and M4 | `matched_prep_out.txt`, `matched_models_out.txt` |
+| 16 | `analysis/matched_robust.R` | Robustness of M3: excluding ambiguous keys, mathematics, and the fastest 5% | `matched_robust_out.txt` |
+| 17 | `analysis/matched_boot.py` | Adoption of each of the 17 wrong answers; participant and question bootstraps; permutation test | `matched_boot.json` |
+| 18 | `analysis/m1_weights.R` | M1 contrast with equal and observed weights over initial correctness | `m1_weights_out.txt` |
+| 19 | `analysis/subject_moderation.R` | Whether the effect of three models on final accuracy differs across subjects | `subject_moderation_out.txt` |
+| 20 | `analysis/arm_diffs.py` | Differences between conditions in participant-level outcomes | `arm_diffs.json` |
+| 21 | `analysis/rho_calibrate.py` | ρ calibrated so that the shared-signal model reproduces the observed share of matching wrong answers | `rho_calibrate.json` |
+| 22 | `analysis/benchmark.py` | Bayesian benchmark at the calibrated ρ with each model's overall accuracy held at its observed value, and sensitivity settings (uses `benchmark_model.py`) | `benchmark.json` |
+| 23 | `analysis/bench_qrange.py` | Benchmark adoption of a lone and a repeated wrong answer across priors from 0.17 to 0.70 | `bench_qrange.json` |
+| 24 | `analysis/deploy.py` | Deployment simulation: single vendors, all three, majority and Bayes-optimal, under the question bank's patterns and three values of ρ | `deploy.json` |
+| 25 | `analysis/reweighting.py`, `analysis/si_extra.py` | Final accuracy reweighted to the question bank's patterns; decision-level adoption by pattern, reweighted adoption, benchmark excess, private knowledge | `reweighting.json`, `si_extra.json` |
+| 26 | `analysis/si_tables.R` | Full fixed- and random-effects tables (SI Appendix, S5) | `si_tables_out.txt`, `si_tables.json` |
+| 27 | `analysis/figures.py` | Figs 2–5 | `figs/*.png` |
+| 28 | `analysis/si_logodds.R` | Condition effects as odds ratios (SI Appendix, S5) | `si_logodds_out.txt` |
 
 The study preregistration is at https://osf.io/nrmke. Its condition labels map to the paper's as follows: prereg C2 is C1, T2 is T1, and T4 is T2. The paper's C2 (one model with reasoning) was added after the preregistration.
 

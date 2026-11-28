@@ -1,0 +1,62 @@
+{
+ "q=0.17, rho=0.366": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.975,
+  "one correct, one different": 0.352
+ },
+ "q=0.17, rho=0.5": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.777,
+  "one correct, one different": 0.352
+ },
+ "q=0.3, rho=0.366": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.939,
+  "one correct, one different": 0.301
+ },
+ "q=0.3, rho=0.5": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.741,
+  "one correct, one different": 0.301
+ },
+ "q=0.4, rho=0.366": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.939,
+  "one correct, one different": 0.293
+ },
+ "q=0.4, rho=0.5": {
+  "alone": 1.0,
+  "one correct, one agrees": 0.741,
+  "one correct, one different": 0.301
+ },
+ "q=0.5, rho=0.366": {
+  "alone": 0.747,
+  "one correct, one agrees": 0.939,
+  "one correct, one different": 0.271
+ },
+ "q=0.5, rho=0.5": {
+  "alone": 0.747,
+  "one correct, one agrees": 0.741,
+  "one correct, one different": 0.293
+ },
+ "q=0.6, rho=0.366": {
+  "alone": 0.747,
+  "one correct, one agrees": 0.939,
+  "one correct, one different": 0.271
+ },
+ "q=0.6, rho=0.5": {
+  "alone": 0.747,
+  "one correct, one agrees": 0.741,
+  "one correct, one different": 0.278
+ },
+ "q=0.7, rho=0.366": {
+  "alone": 0.287,
+  "one correct, one agrees": 0.923,
+  "one correct, one different": 0.24
+ },
+ "q=0.7, rho=0.5": {
+  "alone": 0.287,
+  "one correct, one agrees": 0.725,
+  "one correct, one different": 0.271
+ }
+}

@@ -1,0 +1,108 @@
+
+===== M3 strict matched (17 answers), decision level  n = 6786  singular = FALSE 
+NOTE: Results may be misleading due to involvement in interactions
+ nl     prob     SE  df asymp.LCL asymp.UCL
+ one   0.725 0.0395 Inf     0.648     0.803
+ three 0.267 0.0392 Inf     0.190     0.344
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   -0.458 0.0134 Inf    -0.485    -0.432 -34.237  <.0001
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+NOTE: Results may be misleading due to involvement in interactions
+ contrast    odds.ratio     SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ three / one      0.136 0.0093 Inf     0.119     0.156    1 -29.218  <.0001
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+===== M3 all wrong options, decision level  n = 11396  singular = FALSE 
+NOTE: Results may be misleading due to involvement in interactions
+ nl     prob     SE  df asymp.LCL asymp.UCL
+ one   0.535 0.0467 Inf    0.4436     0.627
+ three 0.133 0.0213 Inf    0.0913     0.175
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+ contrast    estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one   -0.402 0.0278 Inf    -0.457    -0.348 -14.460  <.0001
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+NOTE: Results may be misleading due to involvement in interactions
+ contrast    odds.ratio      SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ three / one      0.133 0.00901 Inf     0.117     0.152    1 -29.796  <.0001
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+===== M4 decision level, n = 11396 
+ others_f                     prob      SE  df asymp.LCL asymp.UCL
+ alone                      0.7023 0.01047 Inf    0.6818    0.7228
+ both correct               0.0344 0.00381 Inf    0.0270    0.0419
+ one correct, one different 0.1096 0.00651 Inf    0.0968    0.1223
+ one correct, one agrees    0.6857 0.02037 Inf    0.6458    0.7256
+ both wrong, none agree     0.0632 0.00733 Inf    0.0488    0.0775
+ both wrong, one agrees     0.7028 0.02195 Inf    0.6598    0.7459
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+ contrast                            estimate     SE  df asymp.LCL asymp.UCL
+ both correct - alone               -0.667841 0.0111 Inf   -0.6960   -0.6397
+ one correct, one different - alone -0.592689 0.0122 Inf   -0.6234   -0.5619
+ one correct, one agrees - alone    -0.016575 0.0223 Inf   -0.0729    0.0398
+ both wrong, none agree - alone     -0.639079 0.0127 Inf   -0.6711   -0.6071
+ both wrong, one agrees - alone      0.000576 0.0237 Inf   -0.0591    0.0603
+ z.ratio p.value
+ -59.963  <.0001
+ -48.631  <.0001
+  -0.742  0.8691
+ -50.404  <.0001
+   0.024  1.0000
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+Conf-level adjustment: dunnettx method for 5 estimates 
+P value adjustment: dunnettx method for 5 tests 
+ contrast            estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ agree_minus_diff       0.576 0.0207 Inf     0.536     0.617  27.866  <.0001
+ bw_agree_minus_none    0.640 0.0227 Inf     0.595     0.684  28.178  <.0001
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+
+===== M4 strict matched, n = 6786 
+ others_f                     prob     SE  df asymp.LCL asymp.UCL
+ alone                      0.7029 0.0108 Inf   0.68168    0.7242
+ both correct               0.0196 0.0055 Inf   0.00884    0.0304
+ one correct, one different 0.1112 0.0099 Inf   0.09176    0.1306
+ one correct, one agrees    0.6866 0.0209 Inf   0.64563    0.7275
+ both wrong, none agree     0.0602 0.0125 Inf   0.03571    0.0847
+ both wrong, one agrees     0.7092 0.0268 Inf   0.65661    0.7617
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+ contrast                           estimate     SE  df asymp.LCL asymp.UCL
+ both correct - alone               -0.68329 0.0121 Inf   -0.7137   -0.6529
+ one correct, one different - alone -0.59175 0.0142 Inf   -0.6277   -0.5558
+ one correct, one agrees - alone    -0.01634 0.0228 Inf   -0.0738    0.0411
+ both wrong, none agree - alone     -0.64270 0.0163 Inf   -0.6837   -0.6017
+ both wrong, one agrees - alone      0.00626 0.0281 Inf   -0.0647    0.0772
+ z.ratio p.value
+ -56.663  <.0001
+ -41.549  <.0001
+  -0.717  0.8796
+ -39.549  <.0001
+   0.223  0.9944
+
+Results are averaged over the levels of: ex 
+Confidence level used: 0.95 
+Conf-level adjustment: dunnettx method for 5 estimates 
+P value adjustment: dunnettx method for 5 tests 

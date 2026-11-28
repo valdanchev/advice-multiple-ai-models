@@ -1,5 +1,6 @@
 Trials with two models agreeing on a wrong answer and a correct third model (initial answer not the shared error): 789
-Benchmark adopting the shared wrong answer, q from subject x confidence level: 1.000
+rho = 0.366: benchmark adopting the shared wrong answer, q from subject x confidence level: 0.991
+rho = 0.5: benchmark adopting the shared wrong answer, q from subject x confidence level: 0.768
 q by confidence level (pooled over subjects):
 conf_initial
 Confident                            0.225

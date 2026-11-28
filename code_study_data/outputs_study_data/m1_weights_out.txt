@@ -1,0 +1,23 @@
+NOTE: Results may be misleading due to involvement in interactions
+equal weights
+ contrast    estimate   SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three - one    0.146 0.05 Inf    0.0478     0.244   2.917  0.0035
+
+Results are averaged over the levels of: ex, ic 
+Confidence level used: 0.95 
+observed share initially correct: 0.1683681 
+observed weights over initial correctness
+ contrast        estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three_minus_one    0.183 0.0628 Inf    0.0602     0.306   2.919  0.0035
+
+Confidence level used: 0.95 
+exp1 
+ contrast        estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three_minus_one    0.199 0.0623 Inf    0.0767     0.321   3.190  0.0014
+
+Confidence level used: 0.95 
+exp2 
+ contrast        estimate     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ three_minus_one    0.168 0.0662 Inf    0.0377     0.297   2.530  0.0114
+
+Confidence level used: 0.95 

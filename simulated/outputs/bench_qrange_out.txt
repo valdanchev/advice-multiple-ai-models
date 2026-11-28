@@ -1,0 +1,12 @@
+q=0.17, rho=0.366 {'alone': 1.0, 'one correct, one agrees': 0.949, 'one correct, one different': 0.358}
+q=0.17, rho=0.5 {'alone': 1.0, 'one correct, one agrees': 0.757, 'one correct, one different': 0.358}
+q=0.3, rho=0.366 {'alone': 1.0, 'one correct, one agrees': 0.788, 'one correct, one different': 0.329}
+q=0.3, rho=0.5 {'alone': 1.0, 'one correct, one agrees': 0.595, 'one correct, one different': 0.329}
+q=0.4, rho=0.366 {'alone': 1.0, 'one correct, one agrees': 0.788, 'one correct, one different': 0.322}
+q=0.4, rho=0.5 {'alone': 1.0, 'one correct, one agrees': 0.595, 'one correct, one different': 0.329}
+q=0.5, rho=0.366 {'alone': 0.767, 'one correct, one agrees': 0.788, 'one correct, one different': 0.305}
+q=0.5, rho=0.5 {'alone': 0.767, 'one correct, one agrees': 0.595, 'one correct, one different': 0.322}
+q=0.6, rho=0.366 {'alone': 0.767, 'one correct, one agrees': 0.788, 'one correct, one different': 0.305}
+q=0.6, rho=0.5 {'alone': 0.767, 'one correct, one agrees': 0.595, 'one correct, one different': 0.312}
+q=0.7, rho=0.366 {'alone': 0.293, 'one correct, one agrees': 0.762, 'one correct, one different': 0.256}
+q=0.7, rho=0.5 {'alone': 0.293, 'one correct, one agrees': 0.57, 'one correct, one different': 0.305}

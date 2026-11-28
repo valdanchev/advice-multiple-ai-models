@@ -174,157 +174,181 @@
     "aic": 8316.2651555
   },
   "M3": {
-    "formula": "adopt_m ~ nl * ex + model_m + (1 | pid) + (1 | item:model_m)",
-    "nobs": 13458,
+    "formula": "adopt_m ~ nl * ex + (1 | pid) + (1 | pair)",
+    "nobs": 6514,
     "ngrps": {
       "pid": 441,
-      "item:model_m": 47
+      "pair": 17
     },
     "singular": false,
     "fixed": [
       {
         "term": "(Intercept)",
-        "est": 0.48565178,
-        "se": 0.43190979,
-        "z": 1.12442873,
-        "p": 0.26083119
+        "est": 1.21557926,
+        "se": 0.27754872,
+        "z": 4.37969687,
+        "p": 0.00001188
       },
       {
         "term": "nlthree",
-        "est": -1.44728402,
-        "se": 0.13609195,
-        "z": -10.6346045,
-        "p": 2.05699597e-26
+        "est": -1.88981234,
+        "se": 0.13468792,
+        "z": -14.031046,
+        "p": 1.00655925e-44
       },
       {
         "term": "exexp2",
-        "est": 0.73827513,
-        "se": 0.1429977,
-        "z": 5.1628461,
-        "p": 2.43223104e-07
-      },
-      {
-        "term": "model_mGPT-4o",
-        "est": -0.35865367,
-        "se": 0.60353635,
-        "z": -0.59425364,
-        "p": 0.55234248
-      },
-      {
-        "term": "model_mLlama 3.1 70B",
-        "est": -0.61137269,
-        "se": 0.59522249,
-        "z": -1.02713305,
-        "p": 0.30435782
+        "est": 0.70135876,
+        "se": 0.13869028,
+        "z": 5.05701468,
+        "p": 4.25870457e-07
       },
       {
         "term": "nlthree:exexp2",
-        "est": -0.63776471,
-        "se": 0.19145527,
-        "z": -3.33114215,
-        "p": 0.0008649
+        "est": -0.70249609,
+        "se": 0.19039866,
+        "z": -3.68960627,
+        "p": 0.0002246
       }
     ],
     "random": [
       {
         "grp": "pid",
         "var1": "(Intercept)",
-        "sdcor": 0.84605152
+        "sdcor": 0.74522856
       },
       {
-        "grp": "item:model_m",
+        "grp": "pair",
         "var1": "(Intercept)",
-        "sdcor": 1.66874124
+        "sdcor": 1.07222183
       }
     ],
-    "aic": 12016.73224601
+    "aic": 6728.64203062
   },
-  "M4": {
-    "formula": "adopt_m ~ others_f + ex + model_m + (1 | pid) + (1 | item:model_m)",
-    "nobs": 13458,
+  "M3all": {
+    "formula": "adopt_m ~ nl * ex + (1 | pid) + (1 | pair)",
+    "nobs": 10969,
     "ngrps": {
       "pid": 441,
-      "item:model_m": 47
+      "pair": 40
     },
     "singular": false,
     "fixed": [
       {
         "term": "(Intercept)",
-        "est": 1.24290155,
-        "se": 0.1743063,
-        "z": 7.13056006,
-        "p": 9.99613416e-13
+        "est": 0.19360943,
+        "se": 0.25097358,
+        "z": 0.77143349,
+        "p": 0.44045003
       },
       {
-        "term": "others_fboth correct",
-        "est": -4.31215792,
-        "se": 0.18340442,
-        "z": -23.5117453,
-        "p": 3.09319808e-122
-      },
-      {
-        "term": "others_fone correct, one different",
-        "est": -3.10434623,
-        "se": 0.13532354,
-        "z": -22.94017845,
-        "p": 1.84670787e-116
-      },
-      {
-        "term": "others_fone correct, one agrees",
-        "est": 0.05199179,
-        "se": 0.12187323,
-        "z": 0.42660551,
-        "p": 0.66966669
-      },
-      {
-        "term": "others_fboth wrong, none agree",
-        "est": -4.252486,
-        "se": 0.21362562,
-        "z": -19.9062544,
-        "p": 3.59186973e-88
-      },
-      {
-        "term": "others_fboth wrong, one agrees",
-        "est": -0.033196,
-        "se": 0.15906877,
-        "z": -0.20868959,
-        "p": 0.83469057
+        "term": "nlthree",
+        "est": -1.94274954,
+        "se": 0.12707978,
+        "z": -15.28763746,
+        "p": 9.24433147e-53
       },
       {
         "term": "exexp2",
-        "est": 0.36574373,
-        "se": 0.09770811,
-        "z": 3.74322779,
-        "p": 0.00018167
+        "est": 0.69369017,
+        "se": 0.13346427,
+        "z": 5.19757202,
+        "p": 2.01908321e-07
       },
       {
-        "term": "model_mGPT-4o",
-        "est": 0.07274604,
-        "se": 0.21440181,
-        "z": 0.33929769,
-        "p": 0.73438548
-      },
-      {
-        "term": "model_mLlama 3.1 70B",
-        "est": -0.38440059,
-        "se": 0.21178409,
-        "z": -1.81505887,
-        "p": 0.06951486
+        "term": "nlthree:exexp2",
+        "est": -0.59254346,
+        "se": 0.17563025,
+        "z": -3.37381213,
+        "p": 0.00074135
       }
     ],
     "random": [
       {
         "grp": "pid",
         "var1": "(Intercept)",
-        "sdcor": 0.86875648
+        "sdcor": 0.69659976
       },
       {
-        "grp": "item:model_m",
+        "grp": "pair",
         "var1": "(Intercept)",
-        "sdcor": 0.55677201
+        "sdcor": 1.44814768
       }
     ],
-    "aic": 10986.5149957
+    "aic": 9402.80330607
+  },
+  "M4": {
+    "formula": "adopt_m ~ others_f + ex + (1 | pid) + (1 | pair)",
+    "nobs": 10969,
+    "ngrps": {
+      "pid": 441,
+      "pair": 40
+    },
+    "singular": false,
+    "fixed": [
+      {
+        "term": "(Intercept)",
+        "est": 1.01735611,
+        "se": 0.13484189,
+        "z": 7.5448078,
+        "p": 4.52955014e-14
+      },
+      {
+        "term": "others_fboth correct",
+        "est": -4.16792306,
+        "se": 0.18060471,
+        "z": -23.07759931,
+        "p": 7.77352243e-118
+      },
+      {
+        "term": "others_fone correct, one different",
+        "est": -2.9796779,
+        "se": 0.12807251,
+        "z": -23.26555406,
+        "p": 9.90068555e-120
+      },
+      {
+        "term": "others_fone correct, one agrees",
+        "est": 0.08762226,
+        "se": 0.14205704,
+        "z": 0.61681038,
+        "p": 0.5373598
+      },
+      {
+        "term": "others_fboth wrong, none agree",
+        "est": -4.13599483,
+        "se": 0.21127278,
+        "z": -19.576563,
+        "p": 2.45004524e-85
+      },
+      {
+        "term": "others_fboth wrong, one agrees",
+        "est": 0.02030512,
+        "se": 0.20001965,
+        "z": 0.10151565,
+        "p": 0.91914114
+      },
+      {
+        "term": "exexp2",
+        "est": 0.3505164,
+        "se": 0.09128404,
+        "z": 3.83984333,
+        "p": 0.00012311
+      }
+    ],
+    "random": [
+      {
+        "grp": "pid",
+        "var1": "(Intercept)",
+        "sdcor": 0.74200634
+      },
+      {
+        "grp": "pair",
+        "var1": "(Intercept)",
+        "sdcor": 0.59050799
+      }
+    ],
+    "aic": 8712.79364694
   },
   "M5": {
     "formula": "follow_wrong ~ nl * ex + (1 | pid) + (1 | item)",

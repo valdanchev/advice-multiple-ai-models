@@ -1,0 +1,8 @@
+NOTE: Results may be misleading due to involvement in interactions
+main                         n= 6786  -0.458 (-0.485 to -0.432) P=6.7e-257 singular=FALSE
+NOTE: Results may be misleading due to involvement in interactions
+excluding ambiguous keys     n= 5186  -0.493 (-0.523 to -0.464) P=8.4e-234 singular=FALSE
+NOTE: Results may be misleading due to involvement in interactions
+excluding mathematics        n= 4809  -0.446 (-0.476 to -0.416) P=3.5e-187 singular=FALSE
+NOTE: Results may be misleading due to involvement in interactions
+excluding fastest 5%         n= 6434  -0.462 (-0.489 to -0.435) P=1.9e-246 singular=FALSE

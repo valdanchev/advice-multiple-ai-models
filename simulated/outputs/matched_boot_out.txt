@@ -1,0 +1,74 @@
+        alone  three  n_alone  n_three                      others  repeated  change  item              subject  ambiguous
+pair                                                                                                                      
+8153:I   0.72   0.02      194      200                both correct     False   -0.71  8153  college_mathematics      False
+5226:H   0.68   0.02      202      204                both correct     False   -0.66  5226         global_facts      False
+600:A    0.69   0.03      191      209                both correct     False   -0.66   600             business      False
+612:D    0.69   0.06      193      200  one correct, one different     False   -0.63   612             business      False
+8705:I   0.66   0.04      202      199      both wrong, none agree     False   -0.63  8705  college_mathematics      False
+8041:G   0.78   0.17      192      198  one correct, one different     False   -0.61  8041  college_mathematics      False
+671:I    0.70   0.10      197      201  one correct, one different     False   -0.60   671             business      False
+6274:B   0.67   0.11      199      205  one correct, one different     False   -0.56  6274     health_nutrition       True
+5533:B   0.69   0.13      199      209  one correct, one different     False   -0.56  5533         global_facts      False
+6634:D   0.64   0.09      204      208      both wrong, none agree     False   -0.55  6634     health_nutrition      False
+6064:C   0.65   0.14      199      202  one correct, one different     False   -0.51  6064     health_nutrition       True
+7832:H   0.74   0.68      203      192     one correct, one agrees      True   -0.06  7832  college_mathematics      False
+8574:I   0.75   0.70      197      200     one correct, one agrees      True   -0.05  8574  college_mathematics       True
+6191:I   0.70   0.67      195      201     one correct, one agrees      True   -0.03  6191     health_nutrition      False
+5678:B   0.72   0.70      200      198     one correct, one agrees      True   -0.02  5678         global_facts       True
+799:C    0.69   0.70      202      196      both wrong, one agrees      True    0.01   799             business      False
+5883:B   0.64   0.69      197      198      both wrong, one agrees      True    0.05  5883         global_facts      False
+{
+ "strict_raw": {
+  "alone": 0.6948900772430184,
+  "three": 0.29210526315789476,
+  "diff": -0.4027848140851237,
+  "ci_participant": [
+   -0.42682144616832934,
+   -0.378537591843768
+  ],
+  "n_alone": 3366,
+  "n_three": 3420
+ },
+ "strict_pair_mean": {
+  "alone": 0.6951495107510516,
+  "three": 0.29606290842277083,
+  "diff": -0.3990866023282807,
+  "ci_question": [
+   -0.5280729120725126,
+   -0.26344667280334827
+  ]
+ },
+ "by_repetition": {
+  "repeated_mean_change": -0.017256129958697557,
+  "repeated_ci_question": [
+   -0.04407329951372766,
+   0.0117570839098353
+  ],
+  "n_repeated": 6,
+  "not_repeated_mean_change": -0.6073577690753261,
+  "not_repeated_ci_question": [
+   -0.6397285239310886,
+   -0.574919145099113
+  ],
+  "n_not_repeated": 11,
+  "perm_p_one_sided": 8.080155138978668e-05,
+  "n_permutations": 12376,
+  "repeated_min_max": [
+   -0.061550697865353055,
+   0.04724914115777057
+  ],
+  "not_repeated_min_max": [
+   -0.7066494845360825,
+   -0.5097019752226479
+  ]
+ },
+ "repeated_excluding_ambiguous": {
+  "n": 4,
+  "changes": [
+   -0.062,
+   -0.031,
+   0.006,
+   0.047
+  ]
+ }
+}
