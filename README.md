@@ -35,7 +35,7 @@ Under the consent participants gave (participant information sheet approved by t
 Research Ethics Committee, DSREC107), individual-level data cannot be shared publicly but may be shared with qualified researchers.
 The anonymised trial-level data are therefore not posted here. Qualified researchers can request them from the
 author with a research plan and a data management plan; from October 2027 they will be held under controlled access
-at the UK Data Service. To reproduce the paper's numbers with them, place the files in `simulated/data_simulated/`
+at the UK Data Service. To reproduce the paper's numbers with the anonymised trial-level data, place the files in `simulated/data_simulated/`
 in the same format and skip the simulation step (see `simulated/README.md`).
 
 ## Requirements
