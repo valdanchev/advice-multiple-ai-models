@@ -5,9 +5,10 @@
 | `survey/survey_C1_T1_T2.pdf` | Qualtrics print-out of the survey for conditions C1 (one model, answers), T1 (three models, answers) and T2 (three models, answers and reasoning), recruited together on 17 October 2025. It includes the participant information sheet, consent form, background questions, instructions, all 32 questions with the advice shown, and the post-survey questions. |
 | `survey/survey_C2.pdf` | The same for condition C2 (one model, answers and reasoning), recruited on 24 October 2025. |
 | `answer_key_check/answer_key_check_32_items.csv` | The post-study check of the MMLU-Pro answer key for each of the 32 questions (see below). |
-
-The design files (the 32 questions, the answer each model gave, the answer shown in the one-model conditions) and the
-public MMLU-Pro model outputs are in `../simulated/materials/`.
+| `stimuli/hits.json` | The 32 MMLU-Pro questions and options |
+| `stimuli/advice_final.json` | The answer each model gave, as shown to participants (checked by hand against the survey print-outs) |
+| `stimuli/design_items.csv` | The design: the 32 questions with key, subject, number of options, the answer each model gave, the answer shown in the one-model conditions and its label, and question order |
+| `stimuli/mmlu_pro_model_outputs_4subjects.csv` | Public MMLU-Pro outputs of GPT-4o, Claude 3.5 Sonnet and Llama 3.1 70B on the 1,126 questions in the four subjects (TIGER-Lab release), used for model accuracies, error correlation and ρ |
 
 **Survey print-outs.** These are Qualtrics print previews. Text such as `${q://QID41/ChoiceGroup/SelectedChoices}` is
 a placeholder that showed the participant's initial answer in the live survey, and `${e://Field/PROLIFIC_PID}` filled

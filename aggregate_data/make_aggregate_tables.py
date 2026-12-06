@@ -1,15 +1,17 @@
 """Aggregate tables from the study data (Studies 1-2), for open posting.
 
 The participant information sheet (DSREC107) allows aggregate presentation of the data, so these tables contain counts
-and rates only, never individual records. Demographic counts below 5 are shown as "<5"; a second cell is shown as "suppressed" where needed to stop a "<5" cell being recovered by subtraction.
+and rates only, not individual records. Demographic counts below 5 are shown as "<5"; a second cell is shown as "suppressed" where needed to stop a "<5" cell being recovered by subtraction.
 Run on the study data (not included in the public package):
-    python3 -I aggregate_data/make_aggregate_tables.py <folder with d.csv, dm.csv, participants.csv> <output folder>
+    python3 -I aggregate_data/make_aggregate_tables.py work/study data/study aggregate_data/tables
+(after bash run_all.sh study; the arguments are the folder with d.csv and dm.csv, the folder with participants.csv,
+and the output folder)
 """
 import sys, pandas as pd
 
-SRC, OUT = sys.argv[1], sys.argv[2]
+SRC, DATA, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 d = pd.read_csv(f"{SRC}/d.csv", dtype={"item": str}); dm = pd.read_csv(f"{SRC}/dm.csv", dtype={"item": str})
-p = pd.read_csv(f"{SRC}/participants.csv", keep_default_na=False)
+p = pd.read_csv(f"{DATA}/participants.csv", keep_default_na=False)
 
 # 1. Condition x question: counts of trials, correct initial and final answers, switches and harmful/beneficial switches
 g = d.groupby(["cond", "item", "subject", "config"])
