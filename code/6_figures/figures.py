@@ -67,17 +67,17 @@ a.set_title("Observed vs Bayes-optimal adoption of a model's wrong answer", font
 fig.tight_layout(); fig.savefig(f"{OUT}/figs/fig4_benchmark.png", dpi=200)
 # Fig 5
 D = json.load(open(f"{OUT}/deploy.json"))["results"]; sc = list(D); scl = ["Question bank\n(observed patterns)", f"ρ = {RC:.2f}\n(estimated)", "ρ = 0\n(independent)", "ρ = 0.5\n(heavily shared)"]
-pols = ["random vendor", "Claude 3.5 Sonnet only", "show all three", "majority only", "Bayes-optimal"]
-pl = ["Random single\nvendor", "Best single\nvendor", "Show all\nthree", "Majority\nonly*", "Bayes-\noptimal*"]
+pols = ["random vendor", "Claude 3.5 Sonnet only", "show all three", "majority only", "Bayes-optimal"]   # keys in deploy.json
+pl = ["Random single model", "Best single model", "Show all three", "Majority only*", "Bayes-optimal*"]
 cs = ["#c9c8c2", "#8a8a85", BLUE, "#86b6ef", "#184f95"]
 fig, ax = plt.subplots(1, 2, figsize=(10.5, 3.8))
 for a, met, ci, ttl in ((ax[0], "correct_per_100", "correct_ci", "A  Correct decisions per 100"), (ax[1], "ai_errors_per_100", "ai_errors_ci", "B  AI-induced errors per 100")):
     for j, (p, c, lab) in enumerate(zip(pols, cs, pl)):
         xx = np.arange(len(sc)) + (j - 2) * .16; val = [D[s][p][met] for s in sc]
         lo = [D[s][p][met] - D[s][p][ci][0] for s in sc]; hi = [D[s][p][ci][1] - D[s][p][met] for s in sc]
-        a.bar(xx, val, .15, color=c, label=lab.replace("-\n", "").replace("\n", " "), zorder=2); a.errorbar(xx, val, yerr=[lo, hi], fmt="none", ecolor="#3d3d3a", lw=.8, capsize=1.5, zorder=3)
+        a.bar(xx, val, .15, color=c, label=lab, zorder=2); a.errorbar(xx, val, yerr=[lo, hi], fmt="none", ecolor="#3d3d3a", lw=.8, capsize=1.5, zorder=3)
     a.set_xticks(np.arange(len(sc)), scl, fontsize=8); a.set_title(ttl, fontsize=10, loc="left")
 ax[0].set_ylim(40, 85); ax[1].set_ylim(0, 4.5); ax[0].legend(frameon=False, fontsize=7, loc="upper left", ncol=3)
-fig.text(0.01, 0.01, "Best single vendor = Claude 3.5 Sonnet. *Model-based predictions; the other displays use observed behaviour. Error bars: 95% bootstrap intervals.", fontsize=7, color="#5c5c57")
+fig.text(0.01, 0.01, "Best single model = Claude 3.5 Sonnet. *Model-based predictions; the other displays use observed behaviour. Error bars: 95% bootstrap intervals.", fontsize=7, color="#5c5c57")
 fig.tight_layout(rect=(0, .04, 1, 1)); fig.savefig(f"{OUT}/figs/fig5_policies.png", dpi=200)
 print(ex.round(3)); print({k: [round(x, 3) for x in v] for k, v in o.items()})
