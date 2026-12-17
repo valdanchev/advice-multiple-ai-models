@@ -13,8 +13,8 @@ errors. Seeing three models reduced the adoption of wrong answers, but only when
 answer repeated by a second model was adopted as often as a single model's wrong answer.
 
 - Preprint: Danchev, V. (2026). Advice from multiple AI models reduces overreliance only when their errors diverge.
-  SSRN. https://ssrn.com/abstract=7796905 (doi:10.2139/ssrn.7796905)
-- Preregistration: https://osf.io/nrmke (doi:10.17605/OSF.IO/NRMKE)
+  SSRN. https://ssrn.com/abstract=7796905, https://doi.org/10.2139/ssrn.7796905
+- Preregistration: https://osf.io/nrmke, https://doi.org/10.17605/OSF.IO/NRMKE
 - Archived release (Zenodo, all versions): https://doi.org/10.5281/zenodo.24534743
 
 ## What is included in the repository
