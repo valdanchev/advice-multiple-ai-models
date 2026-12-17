@@ -69,7 +69,7 @@ Both read the anonymised trial-level data in `DATA_DIR/replication_format/`.
 | `benchmark.py` | Bayesian benchmark at the calibrated ρ, with sensitivity settings | `WORK_DIR/benchmark.csv`, `benchmark.json` |
 | `bench_qrange.py` | Benchmark adoption of a lone and a repeated wrong answer across priors from 0.17 to 0.70 | `bench_qrange.json` |
 | `benchmark_confidence.py` | Benchmark with a confidence-informed prior, at the calibrated ρ | `benchmark_confidence_out.txt` |
-| `deploy.py` | Deployment simulation: single vendors, all three, majority and Bayes-optimal, under the question bank's patterns and under ρ = 0.37, 0 and 0.5 | `deploy.json` |
+| `deploy.py` | Deployment simulation: single models, all three, majority and Bayes-optimal, under the question bank's patterns and under ρ = 0.37, 0 and 0.5 | `deploy.json` |
 | `reweighting.py` | Final accuracy reweighted to the question bank's patterns | `reweighting.json` |
 | `si_extra.py` | Decision-level adoption by pattern (Table 1), reweighted adoption, benchmark excess with intervals, private knowledge | `si_extra.json` |
 

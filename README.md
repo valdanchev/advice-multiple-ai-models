@@ -12,7 +12,8 @@ than one, reduces how often people adopt a wrong AI answer, and whether this dep
 errors. Seeing three models reduced the adoption of wrong answers, but only when the models' errors diverged. A wrong
 answer repeated by a second model was adopted as often as a single model's wrong answer.
 
-- Paper: [preprint link, once posted]
+- Preprint: Danchev, V. (2026). Advice from multiple AI models reduces overreliance only when their errors diverge.
+  SSRN. https://ssrn.com/abstract=7796905 (doi:10.2139/ssrn.7796905)
 - Preregistration: https://osf.io/nrmke (doi:10.17605/OSF.IO/NRMKE)
 - Archived release (Zenodo, all versions): https://doi.org/10.5281/zenodo.24534743
 

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite them as below, and cite the paper."
 title: "Data and code for: Advice from multiple AI models reduces overreliance only when their errors diverge"
-version: 1.2.1
-date-released: 2026-12-07
+version: 1.2.2
+date-released: 2026-12-17
 license: MIT
 authors:
   - family-names: Danchev
@@ -15,3 +15,15 @@ keywords:
   - human-AI decision-making
   - correlated errors
   - large language models
+references:
+  - type: article
+    title: "Advice from multiple AI models reduces overreliance only when their errors diverge"
+    authors:
+      - family-names: Danchev
+        given-names: Valentin
+        orcid: "https://orcid.org/0000-0002-7563-0168"
+    year: 2026
+    publisher:
+      name: SSRN
+    doi: 10.2139/ssrn.7796905
+    url: "https://ssrn.com/abstract=7796905"

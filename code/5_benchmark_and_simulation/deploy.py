@@ -1,4 +1,4 @@
-"""Deployment simulation: each model's accuracy held at its observed value; fixed-vendor baselines, question-bank pattern
+"""Deployment simulation: each model's accuracy held at its observed value; single-model baselines, question-bank pattern
 frequencies, the calibrated rho and sensitivity values, and bootstrap uncertainty (participants for behaviour; questions for the bank frequencies)."""
 import os  # folders are set by run_all.sh; the defaults run the simulated data from the repository root
 WORK, OUT, MAT, DATA, CODE = (os.environ.get(k, v) for k, v in (("WORK_DIR", "work/simulated"), ("OUT_DIR", "outputs/simulated"), ("MAT_DIR", "materials/stimuli"), ("DATA_DIR", "data/simulated"), ("CODE_DIR", "code")))
@@ -68,7 +68,7 @@ for s in scen:
         acc_d = [x[pol][0] for x in draws[s]]; harm_d = [x[pol][1] for x in draws[s]]
         out['results'][s][pol] = {'correct_per_100': round(point[s][pol][0], 1), 'correct_ci': np.round(np.percentile(acc_d, [2.5, 97.5]), 1).tolist(),
                                   'ai_errors_per_100': round(point[s][pol][1], 2), 'ai_errors_ci': np.round(np.percentile(harm_d, [2.5, 97.5]), 2).tolist()}
-    # difference: show all three minus best single vendor (Claude 3.5 Sonnet)
+    # difference: show all three minus best single model (Claude 3.5 Sonnet)
     dif = [x['show all three'][0] - x['Claude 3.5 Sonnet only'][0] for x in draws[s]]; dh = [x['show all three'][1] - x['Claude 3.5 Sonnet only'][1] for x in draws[s]]
     out['results'][s]['three minus Claude only'] = {'correct': round(point[s]['show all three'][0] - point[s]['Claude 3.5 Sonnet only'][0], 1), 'correct_ci': np.round(np.percentile(dif, [2.5, 97.5]), 1).tolist(),
                                                     'ai_errors': round(point[s]['show all three'][1] - point[s]['Claude 3.5 Sonnet only'][1], 2), 'ai_errors_ci': np.round(np.percentile(dh, [2.5, 97.5]), 2).tolist()}

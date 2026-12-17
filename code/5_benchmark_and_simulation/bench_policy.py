@@ -63,7 +63,7 @@ maj_correct = {"3C": 1, "2C1W": 1, "1C2W-agree": 0, "1C2W-split": 1 / 3, "0C3W-a
 n_correct = {"3C": 3, "2C1W": 2, "1C2W-agree": 1, "1C2W-split": 1, "0C3W-agree": 0, "0C3W-2+1": 0, "0C3W-split": 0}
 pol = {}
 for lab, f in dist.items():
-    pa = sum(f[c] * n_correct[c] / 3 for c in CF)                 # single vendor = one of the three at random
+    pa = sum(f[c] * n_correct[c] / 3 for c in CF)                 # single model = one of the three at random
     A = {"(a) single vendor": (pa * a_c + (1 - pa) * a_w, pa * h_c + (1 - pa) * h_w),
          "(b) show all three": (sum(f[c] * acc_T[c] for c in CF), sum(f[c] * harm_T[c] for c in CF)),
          "(c) majority only": (sum(f[c] * (maj_correct[c] * a_c + (1 - maj_correct[c]) * a_w) for c in CF), sum(f[c] * (maj_correct[c] * h_c + (1 - maj_correct[c]) * h_w) for c in CF)),
